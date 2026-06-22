@@ -1,0 +1,26 @@
+:root{
+  --indigo:#4338ca; --indigo2:#4f46e5; --blue:#2563eb; --cyan:#22d3ee;
+  --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+.hero{background:radial-gradient(120% 120% at 82% 12%,rgba(34,211,238,.45) 0%,rgba(34,211,238,0) 45%),linear-gradient(145deg,var(--indigo2) 0%,var(--indigo) 40%,var(--blue) 100%);color:#fff;padding:72px 24px 96px}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:-.5px}
+.mark{width:40px;height:40px;border-radius:11px;background:#fff;color:var(--indigo);display:grid;place-items:center;font-weight:800;font-size:24px;position:relative}
+.mark::after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--cyan);right:7px;bottom:9px}
+.hero h1{margin-top:40px;font-size:42px;font-weight:800;letter-spacing:-1px;line-height:1.1}
+.hero p.sub{margin-top:14px;font-size:17px;color:rgba(255,255,255,.85);max-width:560px}
+.card{max-width:760px;margin:-56px auto 64px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(15,23,42,.10);padding:48px 44px}
+.card h2{font-size:22px;font-weight:700;margin:34px 0 12px;letter-spacing:-.4px}
+.card h2:first-child{margin-top:0}
+.card p,.card li{color:var(--muted);font-size:16px}
+.card ul,.card ol{margin:12px 0 12px 22px}
+.card li{margin:6px 0}
+.card a{color:var(--blue);text-decoration:none;font-weight:600}
+.card a:hover{text-decoration:underline}
+.pill{display:inline-block;background:rgba(34,211,238,.14);color:#0e7490;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:6px}
+.contact{margin-top:36px;padding:22px 24px;background:linear-gradient(135deg,#eef2ff,#ecfeff);border:1px solid #dbeafe;border-radius:14px}
+.contact strong{color:var(--ink)}
+.foot{text-align:center;color:#94a3b8;font-size:13px;padding:0 24px 56px}
+.updated{color:#64748b;font-size:14px;margin-top:8px}
